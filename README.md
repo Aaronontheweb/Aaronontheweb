@@ -15,6 +15,7 @@ Another thing I'm proud of that I've done lately - redid our "Akka.NET Bootcamp"
 
 ## Blog Posts
 <!--START_SECTION:feed-->
+#### [Curbing AI-Coded C# and F# Slop with .NET Slopwatch](https:&#x2F;&#x2F;aaronstannard.com&#x2F;dotnet-slopwatch&#x2F;) - _Wed, 02 Dec 2026 14:00:00 +0000_
 #### [The .NET OSS Relicensing Panic Is an Incentives Problem](https:&#x2F;&#x2F;aaronstannard.com&#x2F;oss-relicensing-is-an-incentives-problem&#x2F;) - _Fri, 21 Aug 2026 11:45:00 +0000_
 #### [Software 2.0: a Security-Critical Project Where I Don&#39;t Read the Code](https:&#x2F;&#x2F;aaronstannard.com&#x2F;a-security-critical-project-where-i-dont-read-the-code&#x2F;) - _Mon, 10 Aug 2026 14:00:00 +0000_
 #### [Escaping the LLM Coding Rat Race](https:&#x2F;&#x2F;aaronstannard.com&#x2F;escaping-ai-coding-ratrace&#x2F;) - _Mon, 27 Jul 2026 22:03:11 +0000_
@@ -24,5 +25,4 @@ Another thing I'm proud of that I've done lately - redid our "Akka.NET Bootcamp"
 #### [Why Am I Paying $40,000 for the Birth of My Child?](https:&#x2F;&#x2F;aaronstannard.com&#x2F;40k-baby&#x2F;) - _Sun, 30 Nov 2025 15:00:00 +0000_
 #### [Stop Failing The &#x60;git clone &amp;&amp; run&#x60; Test](https:&#x2F;&#x2F;aaronstannard.com&#x2F;git-clone-and-run&#x2F;) - _Fri, 17 Oct 2025 15:00:00 +0000_
 #### [Your HTML Comments Are More Powerful Than You Think: Building Custom Validation Grammars with HtmlAgilityPack](https:&#x2F;&#x2F;aaronstannard.com&#x2F;link-validator-html-comments&#x2F;) - _Wed, 01 Oct 2025 15:00:00 +0000_
-#### [There Has Never Been a Better Time to be a Junior Developer - And It Won&#39;t Last Forever](https:&#x2F;&#x2F;aaronstannard.com&#x2F;jr-developer&#x2F;) - _Fri, 22 Aug 2025 19:44:00 +0000_
 <!--END_SECTION:feed-->
